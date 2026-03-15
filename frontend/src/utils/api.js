@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Base API URL - points to our backend server
-const API_BASE_URL = 'http://localhost:5001/api';
+const API_BASE_URL = 'https://ecoquest-backend-sh3i.onrender.com/api';
 
 // Create axios instance with default config
 const api = axios.create({
